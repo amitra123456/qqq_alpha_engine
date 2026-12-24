@@ -224,3 +224,24 @@ python strategies/big8_5050/backtest.py
 ```bash
 python -m pytest tests/test_big8.py tests/test_big8_5050.py tests/test_voltarget.py -v
 ```
+
+---
+
+## 8. Fixed-Amount & Periodic Yearly DCA Study (`$100k` + `$24k/yr`)
+
+Run across all 4 strategies and 11 cadences (`Lump Sum`, `1w`, `2w`, `3w`, `4w`, `1m`, `2m`, `3m`, `4m`, `6m`, `12m`) using:
+```bash
+python scripts/run_dca_schedule_analysis.py --initial 100000 --annual 24000
+```
+Outputs: `data/outputs/dca_schedule_comparison.csv`, `dca_schedule_summary.json`, and `dca_schedule_comparison.png`.
+
+| Cadence | Total Contributed | **Big Eight 50/50 (1.0x)** | Big Eight Weather (1.0x) | Vol-Target QQQ (1.5x) | QQQ Buy & Hold |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Lump Sum Only | \$100,000 | **\$1.851M** (`20.15%` XIRR) | \$1.679M (`19.42%`) | \$1.403M (`18.08%`) | \$1.385M (`17.98%`) |
+| `1w` (weekly) | \$481,306 | **\$4.313M** (`20.53%`) | \$4.082M (`20.04%`) | \$3.362M (`18.30%`) | \$3.367M (`18.31%`) |
+| `1m` (monthly) | \$479,926 | **\$4.356M** (`20.66%`) | \$4.063M (`20.03%`) | \$3.341M (`18.27%`) | \$3.351M (`18.30%`) |
+| `3m` (quarterly) | \$478,021 | **\$4.373M** (`20.77%`) | \$4.024M (`20.02%`) | \$3.320M (`18.29%`) | \$3.315M (`18.28%`) |
+| `6m` (semi-annual) | \$472,041 | **\$4.354M** (`20.86%`) | \$3.986M (`20.06%`) | \$3.272M (`18.28%`) | \$3.265M (`18.27%`) |
+
+- **Key takeaway:** Across **131 rolling 5-year DCA windows (`2011-02 → 2021-12`)**, `Big Eight 50/50 (1.0x)` kept a rock-steady **21.4%–21.8% median XIRR** (worst **+12.9% to +13.1%**) vs Weather (**21.1%–21.2%** med, **+10.2%–10.4%** worst) and QQQ (**17.7%** med, **+10.1%–10.3%** worst).
+- **Cadence choice:** `1w`, `2w`, `1m`, and `3m` all perform virtually identically — the small `±0.2%` XIRR wiggle in `50/50` is just deadband boundary timing luck, not a special calendar edge. Waiting `6m`–`12m` slightly reduces dollars compounded over time (more visibly on QQQ/Weather).
