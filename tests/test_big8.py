@@ -92,3 +92,37 @@ def test_production_signal_respects_deadband() -> None:
     assert reb["action"] == "REBALANCE_AT_NEXT_OPEN"
     assert abs(sum(h["target_weight_pct"] for h in reb["holdings"]) - 100) < 0.05
     assert len([h for h in reb["holdings"] if h["role"] == "STOCK"]) == 8
+
+
+def test_no_single_stock_hijacks_top8() -> None:
+    lu = load_lineups(8)
+    for qd, g in lu.items():
+        assert g.weight.max() < 0.45, f"{qd}: {g.iloc[0].symbol} weight {g.weight.max():.2%} >= 45%"
+
+
+def test_no_extreme_qoq_share_jumps_in_top15() -> None:
+    r = load_ranking().sort_values(["symbol", "quarter_date"]).copy()
+    r["prev_sh"] = r.groupby("symbol")["shares_bn"].shift(1)
+    r["qoq"] = r["shares_bn"] / r["prev_sh"]
+    bad = r[(r["rank"] <= 15) & r["prev_sh"].notna() & ((r["qoq"] > 2.5) | (r["qoq"] < 0.4))]
+    assert bad.empty, f"Extreme QoQ share jumps in top-15:\n{bad[['quarter_date','symbol','rank','shares_bn','prev_sh','qoq']]}"
+
+
+def test_cmcsa_present_all_quarters_and_in_2013_2014_top8() -> None:
+    r = load_ranking()
+    cm = r[r["symbol"] == "CMCSA"]
+    assert len(cm) == r["quarter_date"].nunique() == 64
+    sub = cm[(cm["quarter_date"] >= "2013-03-28") & (cm["quarter_date"] <= "2014-09-30")]
+    assert len(sub) == 7
+    assert (sub["rank"] <= 8).all(), f"CMCSA missing from Top 8:\n{sub}"
+
+
+def test_sanitize_pit_shares_catches_xbrl_unit_and_split_spikes() -> None:
+    from scripts.big8_data import sanitize_pit_shares
+    df = pd.DataFrame({
+        "quarter_date": ["2010-12-31", "2011-03-31", "2011-06-30", "2011-09-30", "2011-12-30", "2012-03-30", "2012-06-29"],
+        "symbol": ["SYN"] * 7,
+        "shares_bn": [1.50, 1.52, 1520.0, 1.51, 1510000.0, 10.6, 1.50],
+    })
+    clean = sanitize_pit_shares(df)
+    assert np.allclose(clean["shares_bn"].values, [1.50, 1.52, 1.52, 1.51, 1.51, 1.51, 1.50], rtol=1e-3)

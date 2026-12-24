@@ -1,0 +1,127 @@
+{
+  "timestamp": "2026-12-24T15:32:29.059254",
+  "strategy": "Big Eight 50/50 Blend (no leverage)",
+  "data_source_mode": "LIVE_ALPACA_SIP_VERIFIED",
+  "bar_as_of_date": "2026-12-23",
+  "stock_prices_as_of": "2026-12-24",
+  "lineup_quarter": "2026-09-30",
+  "parameters": {
+    "top_n": 8,
+    "weather_weight": 0.5,
+    "trend_weight": 0.5,
+    "target_vol": 0.2,
+    "max_exposure": 1.0,
+    "vol_lookback_days": 21,
+    "ema_fast_span": 50,
+    "ema_slow_span": 200,
+    "hysteresis_band": 0.025,
+    "rebalance_deadband": 0.08,
+    "rebalance_on_primary_flip": true
+  },
+  "qqq_close": 680.38,
+  "qqq_realised_vol_pct": 29.85,
+  "ema_fast": 673.76,
+  "ema_slow": 676.59,
+  "flip_to_bull_ema_fast": 693.5,
+  "flip_to_bear_ema_fast": 659.67,
+  "primary_state": 1,
+  "secondary_state": -1,
+  "regime_4bucket": "BULL_PULLBACK",
+  "weather_target": 0.67,
+  "trend_target": 1.0,
+  "target_invested": 0.835,
+  "current_invested": null,
+  "current_invested_source": "unknown (first run)",
+  "prev_primary_state": null,
+  "prev_primary_source": "unknown",
+  "action": "REBALANCE_AT_NEXT_OPEN",
+  "action_reason": "FIRST_RUN",
+  "invested_after_orders": 0.835,
+  "portfolio_equity": 100000.0,
+  "holdings": [
+    {
+      "symbol": "AAPL",
+      "role": "STOCK",
+      "basket_weight_pct": 20.95,
+      "target_weight_pct": 17.49,
+      "target_dollars": 17488.66,
+      "target_shares": 51.0722,
+      "spot_price": 342.43
+    },
+    {
+      "symbol": "GOOGL",
+      "role": "STOCK",
+      "basket_weight_pct": 14.51,
+      "target_weight_pct": 12.12,
+      "target_dollars": 12117.52,
+      "target_shares": 41.8683,
+      "spot_price": 289.42
+    },
+    {
+      "symbol": "MSFT",
+      "role": "STOCK",
+      "basket_weight_pct": 14.02,
+      "target_weight_pct": 11.71,
+      "target_dollars": 11705.38,
+      "target_shares": 25.4349,
+      "spot_price": 460.21
+    },
+    {
+      "symbol": "NVDA",
+      "role": "STOCK",
+      "basket_weight_pct": 14.01,
+      "target_weight_pct": 11.7,
+      "target_dollars": 11696.39,
+      "target_shares": 83.0651,
+      "spot_price": 140.81
+    },
+    {
+      "symbol": "AMZN",
+      "role": "STOCK",
+      "basket_weight_pct": 12.11,
+      "target_weight_pct": 10.11,
+      "target_dollars": 10112.74,
+      "target_shares": 37.0105,
+      "spot_price": 273.24
+    },
+    {
+      "symbol": "SPCX",
+      "role": "STOCK",
+      "basket_weight_pct": 8.75,
+      "target_weight_pct": 7.3,
+      "target_dollars": 7304.56,
+      "target_shares": 47.1536,
+      "spot_price": 154.91
+    },
+    {
+      "symbol": "AVGO",
+      "role": "STOCK",
+      "basket_weight_pct": 7.91,
+      "target_weight_pct": 6.6,
+      "target_dollars": 6604.54,
+      "target_shares": 16.5258,
+      "spot_price": 399.65
+    },
+    {
+      "symbol": "META",
+      "role": "STOCK",
+      "basket_weight_pct": 7.75,
+      "target_weight_pct": 6.47,
+      "target_dollars": 6468.04,
+      "target_shares": 8.8577,
+      "spot_price": 730.22
+    },
+    {
+      "symbol": "SGOV",
+      "role": "TBILL",
+      "basket_weight_pct": null,
+      "target_weight_pct": 16.5,
+      "target_dollars": 16502.16,
+      "target_shares": 164.4788,
+      "spot_price": 100.33
+    }
+  ],
+  "warnings": [
+    "Dropped incomplete 2026-12-24 bar (run before 16:05 ET); signal uses previous completed close."
+  ]
+}

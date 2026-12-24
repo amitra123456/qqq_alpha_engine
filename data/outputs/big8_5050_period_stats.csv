@@ -1,0 +1,16 @@
+period,strategy,cagr_pct,max_dd_pct
+Feb 2011 to latest,Big Eight 50/50 (1.0x),20.07,-28.16
+Feb 2011 to latest,Big Eight Weather Plan (1.0x),19.34,-34.22
+Feb 2011 to latest,QQQ buy & hold,17.91,-35.12
+2011 to mid-2016 (never used in design),Big Eight 50/50 (1.0x),14.55,-16.56
+2011 to mid-2016 (never used in design),Big Eight Weather Plan (1.0x),13.62,-15.98
+2011 to mid-2016 (never used in design),QQQ buy & hold,13.78,-16.1
+Mid-2016 to 2019,Big Eight 50/50 (1.0x),23.26,-23.38
+Mid-2016 to 2019,Big Eight Weather Plan (1.0x),26.33,-19.4
+Mid-2016 to 2019,QQQ buy & hold,22.42,-22.8
+2020 to 2022,Big Eight 50/50 (1.0x),12.85,-27.93
+2020 to 2022,Big Eight Weather Plan (1.0x),6.59,-33.7
+2020 to 2022,QQQ buy & hold,7.86,-35.12
+2023 to latest,Big Eight 50/50 (1.0x),30.57,-26.06
+2023 to latest,Big Eight Weather Plan (1.0x),31.75,-24.93
+2023 to latest,QQQ buy & hold,27.7,-22.77

@@ -2,7 +2,15 @@
 
 Hold QQQ in proportion to how calm the market is: each day the target exposure is 20% divided by QQQ's trailing 21-day realised volatility, capped at 1.5x. Exposure below 1.0x leaves the rest in T-bills; exposure above 1.0x moves part of the QQQ position into QLD (2x daily Nasdaq-100 ETF). No margin, no options, no stock picking.
 
-A second plan, the **Big Eight Weather Plan**, applies the same weather rule (no leverage) to the 8 largest Nasdaq-100 companies; see section 7. Both plans have a website in `site/` (section 8).
+A second plan, the **Big Eight Weather Plan**, applies the same weather rule (no leverage) to the 8 largest Nasdaq-100 companies (section 7). A third plan, the **Big Eight 50/50 Blend** (no leverage), combines 50% Weather volatility control with 50% `F2_med` (`EMA 50/200 ± 2.5%`) trend hysteresis (section 8). All three strategies live in dedicated folders under [`strategies/`](strategies/README.md) with their own Strategy Manuals. Both original plans also have a static website in `site/` (section 9).
+
+### Active Strategies Overview
+
+| Folder | Strategy | Max Leverage | Window | CAGR | Max DD | Sharpe | Calmar | Manual |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| [`strategies/voltarget_qqq/`](strategies/voltarget_qqq/) | Volatility-Target QQQ (v6.0.0) | 1.5x (QLD) | 1999-04 to 2026-12 | 12.71% | -54.89% | 0.58 | 0.23 | [Manual](strategies/voltarget_qqq/STRATEGY_MANUAL.md) |
+| [`strategies/big8_weather/`](strategies/big8_weather/) | Big Eight Weather Plan | 1.0x (none) | 2011-02 to 2026-12 | 19.34% | -34.22% | 0.93 | 0.57 | [Manual](strategies/big8_weather/STRATEGY_MANUAL.md) |
+| [`strategies/big8_5050/`](strategies/big8_5050/) | **Big Eight 50/50 Blend (NEW)** | **1.0x (none)** | 2011-02 to 2026-12 | **20.07%** | **-28.16%** | **0.93** | **0.71** | [Manual](strategies/big8_5050/STRATEGY_MANUAL.md) |
 
 ---
 
@@ -130,20 +138,27 @@ v5.0.0 held the 8 largest Nasdaq-100 stocks by point-in-time market cap while QQ
 
 ```text
 qqq_alpha_engine/
-├── config/strategy_config.yaml               # v6 volatility_target parameters (+ v5 reference keys)
+├── config/strategy_config.yaml               # volatility_target, big_eight, big_eight_5050 (+ v5 reference)
+├── strategies/                               # Dedicated per-strategy folders & Strategy Manuals
+│   ├── README.md
+│   ├── voltarget_qqq/                        # v6 Vol-Target QQQ (max 1.5x via QLD)
+│   ├── big8_weather/                         # Big Eight Weather Plan (1.0x, no leverage)
+│   └── big8_5050/                            # Big Eight 50/50 Blend (1.0x, no leverage, NEW)
 ├── data/
 │   ├── cache/qqq_total_return_1999_2026.csv  # QQQ total-return daily open/close since 1999
 │   ├── cache/yahoo_daily/QLD.csv             # QLD daily prices since 2006 (Yahoo, adjusted)
 │   ├── cache/fred_macro/DTB3.csv             # 3-month T-bill rate
-│   └── outputs/voltarget_*.csv|json          # v6 backtest ledgers, period stats, grid, summary
-│       outputs/production_voltarget_signal.json  # latest v6 order ticket
+│   └── outputs/voltarget_*, big8_*, big8_5050_*  # backtest ledgers, stats, summaries, order tickets
 ├── docs/
 ├── scripts/
-│   ├── run_voltarget_backtest.py             # v6 backtest (this README's numbers)
-│   ├── run_production_voltarget.py           # v6 daily signal and order ticket
+│   ├── run_voltarget_backtest.py, run_production_voltarget.py
+│   ├── run_big8_backtest.py, run_production_big8.py
+│   ├── run_big8_5050_backtest.py, run_production_big8_5050.py
 │   └── run_backtest.py, run_production_daily.py, rebuild_pit_rosters.py   # v5 reference
 └── tests/
-    ├── test_voltarget.py                     # v6: no look-ahead, cap, weights, costs, replay, saved-output check
+    ├── test_voltarget.py                     # v6 tests
+    ├── test_big8.py                          # Big Eight Weather Plan tests
+    ├── test_big8_5050.py                     # Big Eight 50/50 Blend tests
     └── test_production_pit_ma200.py          # v5 reference tests
 ```
 
@@ -191,7 +206,33 @@ tests/test_big8.py                       line-up rules, no look-ahead, no levera
 
 ---
 
-## 8. Website
+## 8. Third plan: Big Eight 50/50 Blend (no leverage)
+
+**Rules.** Same quarterly point-in-time Top-8 Nasdaq-100 cap-weighted basket (`GOOG` dropped; weights drift between quarters). Each completed close computes:
+- Weather sleeve (50%): `min(1.0, 20% / QQQ 21-day vol)`
+- Trend sleeve (50%): `1.0` if `F2_med` primary (`EMA 50` vs `EMA 200` on QQQ with `±2.5%` Schmitt-trigger hysteresis band) is `+1`, else `0.0`
+- Combined target: `W = 0.50 * Weather + 0.50 * Trend` (never above `100%`, remainder in `SGOV`/`BIL`). Trade at the next open on any `primary` flip or `|W - held| >= 0.08`.
+
+**Results, Feb 2011 to Dec 24 2026** (`python strategies/big8_5050/backtest.py`, `10 bps` cost):
+
+| Period | 50/50 (1.0x) CAGR | Weather CAGR | QQQ CAGR | 50/50 Max DD | Weather Max DD | QQQ Max DD |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Feb 2011 to latest** | **20.07%** | 19.34% | 17.91% | **-28.16%** | -34.22% | -35.12% |
+| 2011 to mid-2016 (never used in design) | 14.55% | 13.62% | 13.78% | -16.56% | -15.98% | -16.10% |
+| Mid-2016 to 2019 | 23.26% | 26.33% | 22.42% | -23.38% | -19.40% | -22.80% |
+| 2020 to 2022 | **12.85%** | 6.59% | 7.86% | **-27.93%** | -33.70% | -35.12% |
+| 2023 to latest | 30.57% | 31.75% | 27.70% | -26.06% | -24.93% | -22.77% |
+
+Sharpe **0.93**, Sortino **1.33**, Calmar **0.71** (vs Weather **0.57**, QQQ **0.51**), **57 trades (`3.5/yr`)**, **0.46x/yr turnover** (less than half Weather's `1.04x/yr`). Beats Weather in **13 of 16** calendar years and QQQ in **9 of 16**. Full details, Monte Carlo stress tests, rolling windows, and runbook: [`strategies/big8_5050/STRATEGY_MANUAL.md`](strategies/big8_5050/STRATEGY_MANUAL.md).
+
+```bash
+python strategies/big8_5050/backtest.py
+python strategies/big8_5050/production.py --capital 100000 [--current-invested 0.85] [--prev-primary 1]
+```
+
+---
+
+## 9. Website
 
 `site/` builds a three-page static site (dark theme): a front page comparing both plans, and one page per plan with today's weather, holdings, an investment calculator, a timeframe slider against QQQ, and the full rules and trade history.
 

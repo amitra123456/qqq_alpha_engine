@@ -1,0 +1,1662 @@
+{
+  "runtime_sec": 67.9,
+  "detailed_stats": {
+    "QQQ B&H": {
+      "end_100k": 1397223.0,
+      "cagr_pct": 17.94,
+      "vol_pct": 21.02,
+      "sharpe": 0.81,
+      "sortino": 1.15,
+      "max_dd_pct": -35.12,
+      "calmar": 0.51,
+      "ulcer_idx": 8.78,
+      "max_uw_days": 493,
+      "cvar95_pct": -3.15,
+      "cvar99_pct": -4.96,
+      "ir_vs_qqq": 0.0,
+      "alpha_pct": -0.0,
+      "beta": 1.0,
+      "alpha_t": -9.99,
+      "alpha_p": 0.0,
+      "up_capture_pct": 100.0,
+      "dn_capture_pct": 100.0,
+      "monthly_win_pct": 62.6,
+      "worst_month_pct": -13.6,
+      "worst_qtr_pct": -22.54,
+      "turn_yr": 0.0
+    },
+    "Passive Big-8": {
+      "end_100k": 2200293.0,
+      "cagr_pct": 21.39,
+      "vol_pct": 23.76,
+      "sharpe": 0.87,
+      "sortino": 1.25,
+      "max_dd_pct": -43.94,
+      "calmar": 0.49,
+      "ulcer_idx": 10.29,
+      "max_uw_days": 477,
+      "cvar95_pct": -3.53,
+      "cvar99_pct": -5.28,
+      "ir_vs_qqq": 0.5,
+      "alpha_pct": 2.05,
+      "beta": 1.08,
+      "alpha_t": 1.23,
+      "alpha_p": 0.2195,
+      "up_capture_pct": 115.1,
+      "dn_capture_pct": 109.8,
+      "monthly_win_pct": 61.6,
+      "worst_month_pct": -15.56,
+      "worst_qtr_pct": -25.91,
+      "turn_yr": 0.0
+    },
+    "Current Weather": {
+      "end_100k": 1675398.0,
+      "cagr_pct": 19.38,
+      "vol_pct": 19.25,
+      "sharpe": 0.93,
+      "sortino": 1.33,
+      "max_dd_pct": -34.22,
+      "calmar": 0.57,
+      "ulcer_idx": 8.4,
+      "max_uw_days": 353,
+      "cvar95_pct": -2.83,
+      "cvar99_pct": -4.13,
+      "ir_vs_qqq": 0.1,
+      "alpha_pct": 3.61,
+      "beta": 0.84,
+      "alpha_t": 1.93,
+      "alpha_p": 0.0542,
+      "up_capture_pct": 103.0,
+      "dn_capture_pct": 97.7,
+      "monthly_win_pct": 61.1,
+      "worst_month_pct": -10.65,
+      "worst_qtr_pct": -16.91,
+      "turn_yr": 1.06
+    },
+    "50/50 Big-8 1.0x": {
+      "end_100k": 1848691.0,
+      "cagr_pct": 20.11,
+      "vol_pct": 20.19,
+      "sharpe": 0.93,
+      "sortino": 1.33,
+      "max_dd_pct": -28.16,
+      "calmar": 0.71,
+      "ulcer_idx": 8.6,
+      "max_uw_days": 367,
+      "cvar95_pct": -3.0,
+      "cvar99_pct": -4.49,
+      "ir_vs_qqq": 0.2,
+      "alpha_pct": 3.56,
+      "beta": 0.89,
+      "alpha_t": 1.96,
+      "alpha_p": 0.0499,
+      "up_capture_pct": 103.3,
+      "dn_capture_pct": 94.6,
+      "monthly_win_pct": 61.6,
+      "worst_month_pct": -13.36,
+      "worst_qtr_pct": -17.89,
+      "turn_yr": 0.47
+    },
+    "Q1 Big-8 1.0x": {
+      "end_100k": 1552221.0,
+      "cagr_pct": 18.8,
+      "vol_pct": 18.4,
+      "sharpe": 0.94,
+      "sortino": 1.33,
+      "max_dd_pct": -25.24,
+      "calmar": 0.75,
+      "ulcer_idx": 7.97,
+      "max_uw_days": 350,
+      "cvar95_pct": -2.78,
+      "cvar99_pct": -4.1,
+      "ir_vs_qqq": 0.02,
+      "alpha_pct": 4.43,
+      "beta": 0.75,
+      "alpha_t": 1.98,
+      "alpha_p": 0.0476,
+      "up_capture_pct": 96.5,
+      "dn_capture_pct": 88.0,
+      "monthly_win_pct": 62.6,
+      "worst_month_pct": -10.95,
+      "worst_qtr_pct": -15.14,
+      "turn_yr": 1.27
+    },
+    "50/50 Boosted": {
+      "end_100k": 1987651.0,
+      "cagr_pct": 20.65,
+      "vol_pct": 22.4,
+      "sharpe": 0.88,
+      "sortino": 1.23,
+      "max_dd_pct": -29.39,
+      "calmar": 0.7,
+      "ulcer_idx": 9.76,
+      "max_uw_days": 389,
+      "cvar95_pct": -3.38,
+      "cvar99_pct": -5.09,
+      "ir_vs_qqq": 0.29,
+      "alpha_pct": 2.91,
+      "beta": 0.98,
+      "alpha_t": 1.39,
+      "alpha_p": 0.1658,
+      "up_capture_pct": 116.7,
+      "dn_capture_pct": 117.5,
+      "monthly_win_pct": 61.1,
+      "worst_month_pct": -13.13,
+      "worst_qtr_pct": -20.68,
+      "turn_yr": 5.61
+    }
+  },
+  "paired_hac_5050_vs_weather": {
+    "ann_diff_pct": 0.8,
+    "t_stat": 0.74,
+    "p_val": 0.4597
+  },
+  "calendar_years": {
+    "2011": {
+      "QQQ B&H": -1.22,
+      "Passive Big-8": 1.49,
+      "Current Weather": -2.09,
+      "50/50 Big-8 1.0x": -0.03,
+      "Q1 Big-8 1.0x": -1.75,
+      "50/50 Boosted": -3.56
+    },
+    "2012": {
+      "QQQ B&H": 18.11,
+      "Passive Big-8": 18.27,
+      "Current Weather": 17.93,
+      "50/50 Big-8 1.0x": 18.02,
+      "Q1 Big-8 1.0x": 17.79,
+      "50/50 Boosted": 21.03
+    },
+    "2013": {
+      "QQQ B&H": 36.63,
+      "Passive Big-8": 27.0,
+      "Current Weather": 25.94,
+      "50/50 Big-8 1.0x": 27.0,
+      "Q1 Big-8 1.0x": 27.0,
+      "50/50 Boosted": 41.31
+    },
+    "2014": {
+      "QQQ B&H": 19.18,
+      "Passive Big-8": 17.93,
+      "Current Weather": 17.37,
+      "50/50 Big-8 1.0x": 17.93,
+      "Q1 Big-8 1.0x": 17.74,
+      "50/50 Boosted": 17.38
+    },
+    "2015": {
+      "QQQ B&H": 9.44,
+      "Passive Big-8": 21.77,
+      "Current Weather": 20.71,
+      "50/50 Big-8 1.0x": 20.72,
+      "Q1 Big-8 1.0x": 20.07,
+      "50/50 Boosted": 15.42
+    },
+    "2016": {
+      "QQQ B&H": 7.1,
+      "Passive Big-8": 9.89,
+      "Current Weather": 9.02,
+      "50/50 Big-8 1.0x": 10.2,
+      "Q1 Big-8 1.0x": 8.87,
+      "50/50 Boosted": 7.38
+    },
+    "2017": {
+      "QQQ B&H": 32.66,
+      "Passive Big-8": 41.87,
+      "Current Weather": 40.59,
+      "50/50 Big-8 1.0x": 41.23,
+      "Q1 Big-8 1.0x": 41.87,
+      "50/50 Boosted": 52.34
+    },
+    "2018": {
+      "QQQ B&H": -0.13,
+      "Passive Big-8": 0.68,
+      "Current Weather": 2.8,
+      "50/50 Big-8 1.0x": 1.92,
+      "Q1 Big-8 1.0x": 2.77,
+      "50/50 Boosted": -0.78
+    },
+    "2019": {
+      "QQQ B&H": 38.96,
+      "Passive Big-8": 46.68,
+      "Current Weather": 39.94,
+      "50/50 Big-8 1.0x": 28.67,
+      "Q1 Big-8 1.0x": 21.39,
+      "50/50 Boosted": 30.63
+    },
+    "2020": {
+      "QQQ B&H": 48.41,
+      "Passive Big-8": 53.76,
+      "Current Weather": 32.43,
+      "50/50 Big-8 1.0x": 44.06,
+      "Q1 Big-8 1.0x": 33.29,
+      "50/50 Boosted": 45.74
+    },
+    "2021": {
+      "QQQ B&H": 27.42,
+      "Passive Big-8": 39.09,
+      "Current Weather": 35.08,
+      "50/50 Big-8 1.0x": 36.71,
+      "Q1 Big-8 1.0x": 36.48,
+      "50/50 Boosted": 35.81
+    },
+    "2022": {
+      "QQQ B&H": -32.58,
+      "Passive Big-8": -40.34,
+      "Current Weather": -30.9,
+      "50/50 Big-8 1.0x": -25.64,
+      "Q1 Big-8 1.0x": -16.73,
+      "50/50 Boosted": -25.07
+    },
+    "2023": {
+      "QQQ B&H": 54.86,
+      "Passive Big-8": 75.72,
+      "Current Weather": 70.64,
+      "50/50 Big-8 1.0x": 54.77,
+      "Q1 Big-8 1.0x": 45.22,
+      "50/50 Boosted": 59.36
+    },
+    "2024": {
+      "QQQ B&H": 25.58,
+      "Passive Big-8": 50.77,
+      "Current Weather": 48.02,
+      "50/50 Big-8 1.0x": 50.36,
+      "Q1 Big-8 1.0x": 49.92,
+      "50/50 Boosted": 42.24
+    },
+    "2025": {
+      "QQQ B&H": 20.77,
+      "Passive Big-8": 24.86,
+      "Current Weather": 16.46,
+      "50/50 Big-8 1.0x": 20.94,
+      "Q1 Big-8 1.0x": 15.85,
+      "50/50 Boosted": 18.0
+    },
+    "2026": {
+      "QQQ B&H": 11.72,
+      "Passive Big-8": 1.76,
+      "Current Weather": 0.55,
+      "50/50 Big-8 1.0x": 2.01,
+      "Q1 Big-8 1.0x": 0.6,
+      "50/50 Boosted": 4.54
+    }
+  },
+  "friction_ladder": {
+    "QQQ B&H": {
+      "10": 18.08,
+      "20": 18.08,
+      "30": 18.08,
+      "50": 18.08
+    },
+    "Passive Big-8": {
+      "10": 21.51,
+      "20": 21.51,
+      "30": 21.51,
+      "50": 21.51
+    },
+    "Current Weather": {
+      "10": 19.44,
+      "20": 19.3,
+      "30": 19.17,
+      "50": 18.91
+    },
+    "50/50 Big-8 1.0x": {
+      "10": 20.18,
+      "20": 20.12,
+      "30": 20.05,
+      "50": 19.93
+    },
+    "Q1 Big-8 1.0x": {
+      "10": 18.86,
+      "20": 18.71,
+      "30": 18.55,
+      "50": 18.24
+    },
+    "50/50 Boosted": {
+      "10": 20.73,
+      "20": 20.05,
+      "30": 19.37,
+      "50": 18.02
+    }
+  },
+  "delay_ladder": {
+    "QQQ B&H": {
+      "T+1": 18.08,
+      "T+2": 18.08,
+      "T+3": 18.08
+    },
+    "Passive Big-8": {
+      "T+1": 21.51,
+      "T+2": 21.51,
+      "T+3": 21.51
+    },
+    "Current Weather": {
+      "T+1": 19.44,
+      "T+2": 19.33,
+      "T+3": 19.32
+    },
+    "50/50 Big-8 1.0x": {
+      "T+1": 20.18,
+      "T+2": 20.01,
+      "T+3": 19.9
+    },
+    "Q1 Big-8 1.0x": {
+      "T+1": 18.86,
+      "T+2": 18.63,
+      "T+3": 18.41
+    },
+    "50/50 Boosted": {
+      "T+1": 20.73,
+      "T+2": 20.65,
+      "T+3": 20.89
+    }
+  },
+  "rolling_windows": {
+    "3Y": {
+      "QQQ B&H": {
+        "med_cagr": 18.52,
+        "worst_cagr": 5.48,
+        "pct_gt_qqq": 0.0,
+        "pct_gt_weather": 30.5
+      },
+      "Passive Big-8": {
+        "med_cagr": 22.36,
+        "worst_cagr": 6.23,
+        "pct_gt_qqq": 88.3,
+        "pct_gt_weather": 83.3
+      },
+      "Current Weather": {
+        "med_cagr": 21.18,
+        "worst_cagr": 5.4,
+        "pct_gt_qqq": 69.5,
+        "pct_gt_weather": 0.0
+      },
+      "50/50 Big-8 1.0x": {
+        "med_cagr": 21.3,
+        "worst_cagr": 11.28,
+        "pct_gt_qqq": 70.6,
+        "pct_gt_weather": 63.9
+      },
+      "Q1 Big-8 1.0x": {
+        "med_cagr": 20.0,
+        "worst_cagr": 11.02,
+        "pct_gt_qqq": 60.9,
+        "pct_gt_weather": 63.2
+      },
+      "50/50 Boosted": {
+        "med_cagr": 22.17,
+        "worst_cagr": 10.53,
+        "pct_gt_qqq": 85.7,
+        "pct_gt_weather": 60.7
+      }
+    },
+    "5Y": {
+      "QQQ B&H": {
+        "med_cagr": 17.77,
+        "worst_cagr": 9.76,
+        "pct_gt_qqq": 0.0,
+        "pct_gt_weather": 9.4
+      },
+      "Passive Big-8": {
+        "med_cagr": 22.52,
+        "worst_cagr": 12.08,
+        "pct_gt_qqq": 100.0,
+        "pct_gt_weather": 90.1
+      },
+      "Current Weather": {
+        "med_cagr": 21.15,
+        "worst_cagr": 10.99,
+        "pct_gt_qqq": 90.6,
+        "pct_gt_weather": 0.0
+      },
+      "50/50 Big-8 1.0x": {
+        "med_cagr": 21.21,
+        "worst_cagr": 12.9,
+        "pct_gt_qqq": 94.7,
+        "pct_gt_weather": 70.4
+      },
+      "Q1 Big-8 1.0x": {
+        "med_cagr": 20.1,
+        "worst_cagr": 11.69,
+        "pct_gt_qqq": 74.4,
+        "pct_gt_weather": 53.5
+      },
+      "50/50 Boosted": {
+        "med_cagr": 21.5,
+        "worst_cagr": 12.08,
+        "pct_gt_qqq": 99.9,
+        "pct_gt_weather": 72.8
+      }
+    },
+    "10Y": {
+      "QQQ B&H": {
+        "med_cagr": 18.69,
+        "worst_cagr": 15.34,
+        "pct_gt_qqq": 0.0,
+        "pct_gt_weather": 2.2
+      },
+      "Passive Big-8": {
+        "med_cagr": 23.92,
+        "worst_cagr": 17.42,
+        "pct_gt_qqq": 100.0,
+        "pct_gt_weather": 100.0
+      },
+      "Current Weather": {
+        "med_cagr": 21.88,
+        "worst_cagr": 16.4,
+        "pct_gt_qqq": 97.8,
+        "pct_gt_weather": 0.0
+      },
+      "50/50 Big-8 1.0x": {
+        "med_cagr": 22.16,
+        "worst_cagr": 17.56,
+        "pct_gt_qqq": 100.0,
+        "pct_gt_weather": 92.4
+      },
+      "Q1 Big-8 1.0x": {
+        "med_cagr": 20.75,
+        "worst_cagr": 16.61,
+        "pct_gt_qqq": 75.8,
+        "pct_gt_weather": 2.9
+      },
+      "50/50 Boosted": {
+        "med_cagr": 22.62,
+        "worst_cagr": 18.52,
+        "pct_gt_qqq": 100.0,
+        "pct_gt_weather": 87.6
+      }
+    }
+  },
+  "battery1_5y": {
+    "n_paths": 10000,
+    "horizon_yrs": 5.0,
+    "stats": {
+      "QQQ B&H": {
+        "end_100k": {
+          "mean": 244766.181,
+          "p1": 90938.07,
+          "p5": 121163.15,
+          "p10": 138603.46,
+          "p25": 176524.1,
+          "p50": 228014.52,
+          "p75": 295462.58,
+          "p90": 372203.89,
+          "p95": 426847.26
+        },
+        "cagr": {
+          "mean": 18.221,
+          "p1": -1.88,
+          "p5": 3.91,
+          "p10": 6.75,
+          "p25": 12.04,
+          "p50": 17.92,
+          "p75": 24.19,
+          "p90": 30.06,
+          "p95": 33.68
+        },
+        "mdd": {
+          "mean": -26.626,
+          "p1": -48.32,
+          "p5": -40.61,
+          "p10": -36.91,
+          "p25": -30.87,
+          "p50": -25.83,
+          "p75": -21.12,
+          "p90": -17.47,
+          "p95": -15.93
+        },
+        "sharpe": {
+          "mean": 0.834,
+          "p1": -0.03,
+          "p5": 0.21,
+          "p10": 0.33,
+          "p25": 0.56,
+          "p50": 0.82,
+          "p75": 1.09,
+          "p90": 1.35,
+          "p95": 1.52
+        },
+        "calmar": {
+          "mean": 0.806,
+          "p1": -0.05,
+          "p5": 0.11,
+          "p10": 0.2,
+          "p25": 0.4,
+          "p50": 0.7,
+          "p75": 1.09,
+          "p90": 1.56,
+          "p95": 1.88
+        }
+      },
+      "Passive Big-8": {
+        "end_100k": {
+          "mean": 290309.07,
+          "p1": 90642.73,
+          "p5": 126046.02,
+          "p10": 147206.25,
+          "p25": 194055.82,
+          "p50": 263514.63,
+          "p75": 356609.16,
+          "p90": 472340.52,
+          "p95": 551430.92
+        },
+        "cagr": {
+          "mean": 21.787,
+          "p1": -1.95,
+          "p5": 4.74,
+          "p10": 8.04,
+          "p25": 14.18,
+          "p50": 21.38,
+          "p75": 28.96,
+          "p90": 36.41,
+          "p95": 40.7
+        },
+        "mdd": {
+          "mean": -29.469,
+          "p1": -52.66,
+          "p5": -44.63,
+          "p10": -40.5,
+          "p25": -34.3,
+          "p50": -28.4,
+          "p75": -23.48,
+          "p90": -19.67,
+          "p95": -17.82
+        },
+        "sharpe": {
+          "mean": 0.884,
+          "p1": -0.02,
+          "p5": 0.25,
+          "p10": 0.37,
+          "p25": 0.61,
+          "p50": 0.87,
+          "p75": 1.15,
+          "p90": 1.42,
+          "p95": 1.58
+        },
+        "calmar": {
+          "mean": 0.866,
+          "p1": -0.05,
+          "p5": 0.12,
+          "p10": 0.22,
+          "p25": 0.43,
+          "p50": 0.75,
+          "p75": 1.18,
+          "p90": 1.67,
+          "p95": 2.02
+        }
+      },
+      "Current Weather": {
+        "end_100k": {
+          "mean": 259975.926,
+          "p1": 98121.57,
+          "p5": 128147.93,
+          "p10": 146687.48,
+          "p25": 185352.62,
+          "p50": 241906.64,
+          "p75": 314273.84,
+          "p90": 398910.21,
+          "p95": 456698.03
+        },
+        "cagr": {
+          "mean": 19.627,
+          "p1": -0.38,
+          "p5": 5.09,
+          "p10": 7.96,
+          "p25": 13.14,
+          "p50": 19.32,
+          "p75": 25.74,
+          "p90": 31.88,
+          "p95": 35.5
+        },
+        "mdd": {
+          "mean": -24.471,
+          "p1": -44.53,
+          "p5": -37.34,
+          "p10": -33.69,
+          "p25": -28.35,
+          "p50": -23.44,
+          "p75": -19.4,
+          "p90": -16.63,
+          "p95": -15.37
+        },
+        "sharpe": {
+          "mean": 0.939,
+          "p1": 0.0,
+          "p5": 0.26,
+          "p10": 0.41,
+          "p25": 0.65,
+          "p50": 0.93,
+          "p75": 1.22,
+          "p90": 1.49,
+          "p95": 1.64
+        },
+        "calmar": {
+          "mean": 0.931,
+          "p1": -0.01,
+          "p5": 0.15,
+          "p10": 0.26,
+          "p25": 0.48,
+          "p50": 0.82,
+          "p75": 1.26,
+          "p90": 1.75,
+          "p95": 2.09
+        }
+      },
+      "50/50 Big-8 1.0x": {
+        "end_100k": {
+          "mean": 268227.236,
+          "p1": 100396.19,
+          "p5": 131462.04,
+          "p10": 150627.95,
+          "p25": 191183.22,
+          "p50": 248839.44,
+          "p75": 324363.94,
+          "p90": 415052.69,
+          "p95": 471021.71
+        },
+        "cagr": {
+          "mean": 20.35,
+          "p1": 0.08,
+          "p5": 5.62,
+          "p10": 8.54,
+          "p25": 13.84,
+          "p50": 20.0,
+          "p75": 26.53,
+          "p90": 32.93,
+          "p95": 36.34
+        },
+        "mdd": {
+          "mean": -24.901,
+          "p1": -45.3,
+          "p5": -37.96,
+          "p10": -34.3,
+          "p25": -28.82,
+          "p50": -23.79,
+          "p75": -19.84,
+          "p90": -16.86,
+          "p95": -15.44
+        },
+        "sharpe": {
+          "mean": 0.939,
+          "p1": 0.03,
+          "p5": 0.29,
+          "p10": 0.42,
+          "p25": 0.66,
+          "p50": 0.92,
+          "p75": 1.21,
+          "p90": 1.47,
+          "p95": 1.63
+        },
+        "calmar": {
+          "mean": 0.946,
+          "p1": 0.0,
+          "p5": 0.17,
+          "p10": 0.27,
+          "p25": 0.5,
+          "p50": 0.84,
+          "p75": 1.27,
+          "p90": 1.77,
+          "p95": 2.12
+        }
+      },
+      "Q1 Big-8 1.0x": {
+        "end_100k": {
+          "mean": 251736.761,
+          "p1": 100713.25,
+          "p5": 128671.29,
+          "p10": 146513.28,
+          "p25": 183776.02,
+          "p50": 235481.88,
+          "p75": 301774.04,
+          "p90": 378412.37,
+          "p95": 429924.63
+        },
+        "cagr": {
+          "mean": 18.988,
+          "p1": 0.14,
+          "p5": 5.17,
+          "p10": 7.94,
+          "p25": 12.94,
+          "p50": 18.68,
+          "p75": 24.72,
+          "p90": 30.49,
+          "p95": 33.87
+        },
+        "mdd": {
+          "mean": -23.14,
+          "p1": -42.76,
+          "p5": -35.29,
+          "p10": -32.11,
+          "p25": -26.86,
+          "p50": -22.08,
+          "p75": -18.27,
+          "p90": -15.75,
+          "p95": -14.48
+        },
+        "sharpe": {
+          "mean": 0.945,
+          "p1": 0.02,
+          "p5": 0.27,
+          "p10": 0.41,
+          "p25": 0.66,
+          "p50": 0.94,
+          "p75": 1.22,
+          "p90": 1.5,
+          "p95": 1.65
+        },
+        "calmar": {
+          "mean": 0.951,
+          "p1": 0.0,
+          "p5": 0.17,
+          "p10": 0.27,
+          "p25": 0.5,
+          "p50": 0.84,
+          "p75": 1.29,
+          "p90": 1.77,
+          "p95": 2.11
+        }
+      },
+      "50/50 Boosted": {
+        "end_100k": {
+          "mean": 279539.96,
+          "p1": 91549.0,
+          "p5": 123210.31,
+          "p10": 143844.05,
+          "p25": 188966.83,
+          "p50": 253641.99,
+          "p75": 343454.23,
+          "p90": 449139.76,
+          "p95": 522773.66
+        },
+        "cagr": {
+          "mean": 20.96,
+          "p1": -1.75,
+          "p5": 4.26,
+          "p10": 7.54,
+          "p25": 13.57,
+          "p50": 20.46,
+          "p75": 27.99,
+          "p90": 35.04,
+          "p95": 39.21
+        },
+        "mdd": {
+          "mean": -28.199,
+          "p1": -50.61,
+          "p5": -42.59,
+          "p10": -38.67,
+          "p25": -32.77,
+          "p50": -27.0,
+          "p75": -22.66,
+          "p90": -19.19,
+          "p95": -17.87
+        },
+        "sharpe": {
+          "mean": 0.884,
+          "p1": -0.02,
+          "p5": 0.22,
+          "p10": 0.36,
+          "p25": 0.6,
+          "p50": 0.87,
+          "p75": 1.16,
+          "p90": 1.42,
+          "p95": 1.57
+        },
+        "calmar": {
+          "mean": 0.865,
+          "p1": -0.04,
+          "p5": 0.11,
+          "p10": 0.22,
+          "p25": 0.44,
+          "p50": 0.75,
+          "p75": 1.18,
+          "p90": 1.67,
+          "p95": 1.98
+        }
+      }
+    },
+    "probs_5050_1x": {
+      "P_gt_QQQ_cagr": 71.6,
+      "P_gt_QQQ_calmar": 72.1,
+      "P_gt_QQQ_sharpe": 75.0,
+      "P_better_mdd_QQQ": 64.9,
+      "P_gt_Weather_cagr": 63.8,
+      "P_gt_Weather_calmar": 52.9,
+      "P_better_mdd_Weather": 37.4,
+      "P_gt_Passive_calmar": 66.8,
+      "P_mdd_le_25": {
+        "QQQ B&H": 53.8,
+        "Passive Big-8": 68.7,
+        "Current Weather": 41.0,
+        "50/50 Big-8 1.0x": 43.0,
+        "Q1 Big-8 1.0x": 33.4,
+        "50/50 Boosted": 60.9
+      },
+      "P_mdd_le_30": {
+        "QQQ B&H": 28.2,
+        "Passive Big-8": 42.0,
+        "Current Weather": 19.3,
+        "50/50 Big-8 1.0x": 20.7,
+        "Q1 Big-8 1.0x": 14.5,
+        "50/50 Boosted": 35.4
+      },
+      "P_mdd_le_40": {
+        "QQQ B&H": 5.5,
+        "Passive Big-8": 10.8,
+        "Current Weather": 2.7,
+        "50/50 Big-8 1.0x": 3.2,
+        "Q1 Big-8 1.0x": 1.7,
+        "50/50 Boosted": 7.9
+      },
+      "P_loss": {
+        "QQQ B&H": 1.97,
+        "Passive Big-8": 1.84,
+        "Current Weather": 1.2,
+        "50/50 Big-8 1.0x": 0.99,
+        "Q1 Big-8 1.0x": 0.96,
+        "50/50 Boosted": 1.62
+      },
+      "P_lt_tbills": {
+        "QQQ B&H": 2.96,
+        "Passive Big-8": 2.65,
+        "Current Weather": 1.94,
+        "50/50 Big-8 1.0x": 1.67,
+        "Q1 Big-8 1.0x": 1.79,
+        "50/50 Boosted": 2.61
+      }
+    }
+  },
+  "battery1_10y": {
+    "n_paths": 10000,
+    "horizon_yrs": 10.0,
+    "stats": {
+      "QQQ B&H": {
+        "end_100k": {
+          "mean": 611496.35,
+          "p1": 145787.31,
+          "p5": 210931.18,
+          "p10": 259560.22,
+          "p25": 361960.98,
+          "p50": 526881.79,
+          "p75": 770148.96,
+          "p90": 1058080.88,
+          "p95": 1283041.49
+        },
+        "cagr": {
+          "mean": 18.249,
+          "p1": 3.84,
+          "p5": 7.75,
+          "p10": 10.01,
+          "p25": 13.73,
+          "p50": 18.08,
+          "p75": 22.65,
+          "p90": 26.61,
+          "p95": 29.07
+        },
+        "mdd": {
+          "mean": -31.105,
+          "p1": -53.09,
+          "p5": -45.05,
+          "p10": -41.3,
+          "p25": -35.3,
+          "p50": -29.9,
+          "p75": -25.95,
+          "p90": -22.54,
+          "p95": -20.78
+        },
+        "sharpe": {
+          "mean": 0.83,
+          "p1": 0.21,
+          "p5": 0.38,
+          "p10": 0.47,
+          "p25": 0.64,
+          "p50": 0.82,
+          "p75": 1.02,
+          "p90": 1.19,
+          "p95": 1.31
+        },
+        "calmar": {
+          "mean": 0.648,
+          "p1": 0.09,
+          "p5": 0.2,
+          "p10": 0.27,
+          "p25": 0.41,
+          "p50": 0.6,
+          "p75": 0.83,
+          "p90": 1.09,
+          "p95": 1.25
+        }
+      },
+      "Passive Big-8": {
+        "end_100k": {
+          "mean": 864936.132,
+          "p1": 156265.59,
+          "p5": 240732.08,
+          "p10": 303375.85,
+          "p25": 452444.93,
+          "p50": 712583.69,
+          "p75": 1094996.79,
+          "p90": 1594993.69,
+          "p95": 1990441.04
+        },
+        "cagr": {
+          "mean": 21.788,
+          "p1": 4.56,
+          "p5": 9.18,
+          "p10": 11.74,
+          "p25": 16.29,
+          "p50": 21.7,
+          "p75": 27.04,
+          "p90": 31.91,
+          "p95": 34.86
+        },
+        "mdd": {
+          "mean": -34.299,
+          "p1": -57.58,
+          "p5": -49.48,
+          "p10": -45.15,
+          "p25": -38.94,
+          "p50": -33.1,
+          "p75": -28.55,
+          "p90": -25.38,
+          "p95": -23.12
+        },
+        "sharpe": {
+          "mean": 0.881,
+          "p1": 0.24,
+          "p5": 0.41,
+          "p10": 0.51,
+          "p25": 0.68,
+          "p50": 0.88,
+          "p75": 1.07,
+          "p90": 1.25,
+          "p95": 1.36
+        },
+        "calmar": {
+          "mean": 0.7,
+          "p1": 0.09,
+          "p5": 0.21,
+          "p10": 0.28,
+          "p25": 0.44,
+          "p50": 0.65,
+          "p75": 0.9,
+          "p90": 1.17,
+          "p95": 1.37
+        }
+      },
+      "Current Weather": {
+        "end_100k": {
+          "mean": 691727.214,
+          "p1": 165807.25,
+          "p5": 236555.51,
+          "p10": 288126.64,
+          "p25": 403605.94,
+          "p50": 593577.33,
+          "p75": 869504.47,
+          "p90": 1203079.73,
+          "p95": 1449637.39
+        },
+        "cagr": {
+          "mean": 19.669,
+          "p1": 5.19,
+          "p5": 8.99,
+          "p10": 11.16,
+          "p25": 14.97,
+          "p50": 19.49,
+          "p75": 24.14,
+          "p90": 28.24,
+          "p95": 30.65
+        },
+        "mdd": {
+          "mean": -28.459,
+          "p1": -49.16,
+          "p5": -41.46,
+          "p10": -37.88,
+          "p25": -32.39,
+          "p50": -27.33,
+          "p75": -23.53,
+          "p90": -20.55,
+          "p95": -19.07
+        },
+        "sharpe": {
+          "mean": 0.943,
+          "p1": 0.27,
+          "p5": 0.45,
+          "p10": 0.55,
+          "p25": 0.73,
+          "p50": 0.94,
+          "p75": 1.14,
+          "p90": 1.33,
+          "p95": 1.44
+        },
+        "calmar": {
+          "mean": 0.762,
+          "p1": 0.12,
+          "p5": 0.25,
+          "p10": 0.32,
+          "p25": 0.49,
+          "p50": 0.71,
+          "p75": 0.98,
+          "p90": 1.26,
+          "p95": 1.47
+        }
+      },
+      "50/50 Big-8 1.0x": {
+        "end_100k": {
+          "mean": 736012.589,
+          "p1": 174273.09,
+          "p5": 249234.49,
+          "p10": 304990.78,
+          "p25": 429430.56,
+          "p50": 632352.25,
+          "p75": 925988.68,
+          "p90": 1276320.81,
+          "p95": 1560793.53
+        },
+        "cagr": {
+          "mean": 20.401,
+          "p1": 5.71,
+          "p5": 9.56,
+          "p10": 11.8,
+          "p25": 15.69,
+          "p50": 20.25,
+          "p75": 24.93,
+          "p90": 29.0,
+          "p95": 31.62
+        },
+        "mdd": {
+          "mean": -28.903,
+          "p1": -48.97,
+          "p5": -41.98,
+          "p10": -38.22,
+          "p25": -32.78,
+          "p50": -27.74,
+          "p75": -23.93,
+          "p90": -21.25,
+          "p95": -19.54
+        },
+        "sharpe": {
+          "mean": 0.94,
+          "p1": 0.29,
+          "p5": 0.47,
+          "p10": 0.56,
+          "p25": 0.74,
+          "p50": 0.94,
+          "p75": 1.14,
+          "p90": 1.32,
+          "p95": 1.43
+        },
+        "calmar": {
+          "mean": 0.775,
+          "p1": 0.14,
+          "p5": 0.26,
+          "p10": 0.34,
+          "p25": 0.5,
+          "p50": 0.73,
+          "p75": 0.99,
+          "p90": 1.27,
+          "p95": 1.47
+        }
+      },
+      "Q1 Big-8 1.0x": {
+        "end_100k": {
+          "mean": 646904.255,
+          "p1": 169023.11,
+          "p5": 236866.45,
+          "p10": 285753.3,
+          "p25": 393952.27,
+          "p50": 564249.13,
+          "p75": 810970.17,
+          "p90": 1105634.47,
+          "p95": 1335614.76
+        },
+        "cagr": {
+          "mean": 19.041,
+          "p1": 5.39,
+          "p5": 9.01,
+          "p10": 11.07,
+          "p25": 14.69,
+          "p50": 18.89,
+          "p75": 23.28,
+          "p90": 27.16,
+          "p95": 29.59
+        },
+        "mdd": {
+          "mean": -26.917,
+          "p1": -46.16,
+          "p5": -39.28,
+          "p10": -35.84,
+          "p25": -30.62,
+          "p50": -25.9,
+          "p75": -22.19,
+          "p90": -19.35,
+          "p95": -17.98
+        },
+        "sharpe": {
+          "mean": 0.949,
+          "p1": 0.29,
+          "p5": 0.46,
+          "p10": 0.57,
+          "p25": 0.74,
+          "p50": 0.95,
+          "p75": 1.15,
+          "p90": 1.33,
+          "p95": 1.45
+        },
+        "calmar": {
+          "mean": 0.779,
+          "p1": 0.14,
+          "p5": 0.26,
+          "p10": 0.34,
+          "p25": 0.5,
+          "p50": 0.73,
+          "p75": 1.0,
+          "p90": 1.29,
+          "p95": 1.49
+        }
+      },
+      "50/50 Boosted": {
+        "end_100k": {
+          "mean": 804629.297,
+          "p1": 154529.92,
+          "p5": 234593.87,
+          "p10": 291102.44,
+          "p25": 425227.73,
+          "p50": 664405.52,
+          "p75": 1025108.72,
+          "p90": 1469235.93,
+          "p95": 1832820.57
+        },
+        "cagr": {
+          "mean": 21.016,
+          "p1": 4.45,
+          "p5": 8.9,
+          "p10": 11.28,
+          "p25": 15.57,
+          "p50": 20.85,
+          "p75": 26.21,
+          "p90": 30.83,
+          "p95": 33.76
+        },
+        "mdd": {
+          "mean": -32.711,
+          "p1": -54.71,
+          "p5": -47.23,
+          "p10": -43.17,
+          "p25": -37.13,
+          "p50": -31.52,
+          "p75": -27.15,
+          "p90": -24.12,
+          "p95": -22.17
+        },
+        "sharpe": {
+          "mean": 0.889,
+          "p1": 0.24,
+          "p5": 0.41,
+          "p10": 0.51,
+          "p25": 0.68,
+          "p50": 0.88,
+          "p75": 1.09,
+          "p90": 1.27,
+          "p95": 1.38
+        },
+        "calmar": {
+          "mean": 0.708,
+          "p1": 0.1,
+          "p5": 0.21,
+          "p10": 0.29,
+          "p25": 0.44,
+          "p50": 0.65,
+          "p75": 0.92,
+          "p90": 1.2,
+          "p95": 1.38
+        }
+      }
+    },
+    "probs_5050_1x": {
+      "P_gt_QQQ_cagr": 79.3,
+      "P_gt_QQQ_calmar": 79.3,
+      "P_gt_QQQ_sharpe": 84.5,
+      "P_better_mdd_QQQ": 69.3,
+      "P_gt_Weather_cagr": 68.9,
+      "P_gt_Weather_calmar": 54.1,
+      "P_better_mdd_Weather": 38.3,
+      "P_gt_Passive_calmar": 73.1,
+      "P_mdd_le_25": {
+        "QQQ B&H": 79.3,
+        "Passive Big-8": 91.0,
+        "Current Weather": 65.4,
+        "50/50 Big-8 1.0x": 68.8,
+        "Q1 Big-8 1.0x": 56.6,
+        "50/50 Boosted": 85.5
+      },
+      "P_mdd_le_30": {
+        "QQQ B&H": 49.3,
+        "Passive Big-8": 67.1,
+        "Current Weather": 34.9,
+        "50/50 Big-8 1.0x": 37.5,
+        "Q1 Big-8 1.0x": 27.3,
+        "50/50 Boosted": 58.6
+      },
+      "P_mdd_le_40": {
+        "QQQ B&H": 12.2,
+        "Passive Big-8": 21.9,
+        "Current Weather": 7.0,
+        "50/50 Big-8 1.0x": 7.2,
+        "Q1 Big-8 1.0x": 4.4,
+        "50/50 Boosted": 16.5
+      },
+      "P_loss": {
+        "QQQ B&H": 0.14,
+        "Passive Big-8": 0.06,
+        "Current Weather": 0.04,
+        "50/50 Big-8 1.0x": 0.03,
+        "Q1 Big-8 1.0x": 0.03,
+        "50/50 Boosted": 0.15
+      },
+      "P_lt_tbills": {
+        "QQQ B&H": 0.4,
+        "Passive Big-8": 0.29,
+        "Current Weather": 0.12,
+        "50/50 Big-8 1.0x": 0.11,
+        "Q1 Big-8 1.0x": 0.12,
+        "50/50 Boosted": 0.27
+      }
+    }
+  },
+  "battery2_synthetic_10y": {
+    "63": {
+      "QQQ B&H": {
+        "med_cagr": 18.3,
+        "med_mdd": -29.26,
+        "med_sh": 0.83,
+        "med_cal": 0.603,
+        "p_gt_weather_cal": 30.0,
+        "p_gt_qqq_cal": 0.0,
+        "p_gt_passive_cal": 38.0
+      },
+      "Passive Big-8": {
+        "med_cagr": 21.97,
+        "med_mdd": -33.87,
+        "med_sh": 0.88,
+        "med_cal": 0.642,
+        "p_gt_weather_cal": 27.4,
+        "p_gt_qqq_cal": 62.0,
+        "p_gt_passive_cal": 0.0
+      },
+      "Current Weather": {
+        "med_cagr": 19.53,
+        "med_mdd": -27.68,
+        "med_sh": 0.93,
+        "med_cal": 0.706,
+        "p_gt_weather_cal": 0.0,
+        "p_gt_qqq_cal": 70.0,
+        "p_gt_passive_cal": 72.6
+      },
+      "50/50 Big-8 1.0x": {
+        "med_cagr": 19.2,
+        "med_mdd": -27.65,
+        "med_sh": 0.88,
+        "med_cal": 0.672,
+        "p_gt_weather_cal": 38.0,
+        "p_gt_qqq_cal": 64.0,
+        "p_gt_passive_cal": 59.8
+      },
+      "Q1 Big-8 1.0x": {
+        "med_cagr": 17.78,
+        "med_mdd": -25.45,
+        "med_sh": 0.87,
+        "med_cal": 0.674,
+        "p_gt_weather_cal": 36.8,
+        "p_gt_qqq_cal": 59.2,
+        "p_gt_passive_cal": 54.4
+      },
+      "50/50 Boosted": {
+        "med_cagr": 19.8,
+        "med_mdd": -30.11,
+        "med_sh": 0.84,
+        "med_cal": 0.651,
+        "p_gt_weather_cal": 30.8,
+        "p_gt_qqq_cal": 56.8,
+        "p_gt_passive_cal": 50.0
+      }
+    },
+    "126": {
+      "QQQ B&H": {
+        "med_cagr": 18.18,
+        "med_mdd": -28.72,
+        "med_sh": 0.83,
+        "med_cal": 0.621,
+        "p_gt_weather_cal": 22.2,
+        "p_gt_qqq_cal": 0.0,
+        "p_gt_passive_cal": 36.6
+      },
+      "Passive Big-8": {
+        "med_cagr": 21.65,
+        "med_mdd": -32.99,
+        "med_sh": 0.89,
+        "med_cal": 0.643,
+        "p_gt_weather_cal": 23.4,
+        "p_gt_qqq_cal": 63.4,
+        "p_gt_passive_cal": 0.0
+      },
+      "Current Weather": {
+        "med_cagr": 19.69,
+        "med_mdd": -26.62,
+        "med_sh": 0.94,
+        "med_cal": 0.725,
+        "p_gt_weather_cal": 0.0,
+        "p_gt_qqq_cal": 77.8,
+        "p_gt_passive_cal": 76.6
+      },
+      "50/50 Big-8 1.0x": {
+        "med_cagr": 19.16,
+        "med_mdd": -27.14,
+        "med_sh": 0.89,
+        "med_cal": 0.715,
+        "p_gt_weather_cal": 40.2,
+        "p_gt_qqq_cal": 69.4,
+        "p_gt_passive_cal": 62.0
+      },
+      "Q1 Big-8 1.0x": {
+        "med_cagr": 17.56,
+        "med_mdd": -25.24,
+        "med_sh": 0.89,
+        "med_cal": 0.704,
+        "p_gt_weather_cal": 37.6,
+        "p_gt_qqq_cal": 63.6,
+        "p_gt_passive_cal": 57.8
+      },
+      "50/50 Boosted": {
+        "med_cagr": 19.88,
+        "med_mdd": -29.39,
+        "med_sh": 0.85,
+        "med_cal": 0.679,
+        "p_gt_weather_cal": 30.0,
+        "p_gt_qqq_cal": 62.6,
+        "p_gt_passive_cal": 49.0
+      }
+    },
+    "252": {
+      "QQQ B&H": {
+        "med_cagr": 18.37,
+        "med_mdd": -28.9,
+        "med_sh": 0.83,
+        "med_cal": 0.633,
+        "p_gt_weather_cal": 22.2,
+        "p_gt_qqq_cal": 0.0,
+        "p_gt_passive_cal": 40.8
+      },
+      "Passive Big-8": {
+        "med_cagr": 21.62,
+        "med_mdd": -33.98,
+        "med_sh": 0.88,
+        "med_cal": 0.648,
+        "p_gt_weather_cal": 21.2,
+        "p_gt_qqq_cal": 59.2,
+        "p_gt_passive_cal": 0.0
+      },
+      "Current Weather": {
+        "med_cagr": 19.45,
+        "med_mdd": -25.87,
+        "med_sh": 0.94,
+        "med_cal": 0.734,
+        "p_gt_weather_cal": 0.0,
+        "p_gt_qqq_cal": 77.8,
+        "p_gt_passive_cal": 78.8
+      },
+      "50/50 Big-8 1.0x": {
+        "med_cagr": 19.25,
+        "med_mdd": -26.94,
+        "med_sh": 0.9,
+        "med_cal": 0.726,
+        "p_gt_weather_cal": 51.4,
+        "p_gt_qqq_cal": 71.8,
+        "p_gt_passive_cal": 68.8
+      },
+      "Q1 Big-8 1.0x": {
+        "med_cagr": 17.67,
+        "med_mdd": -25.24,
+        "med_sh": 0.9,
+        "med_cal": 0.736,
+        "p_gt_weather_cal": 48.0,
+        "p_gt_qqq_cal": 69.0,
+        "p_gt_passive_cal": 63.8
+      },
+      "50/50 Boosted": {
+        "med_cagr": 19.73,
+        "med_mdd": -29.39,
+        "med_sh": 0.86,
+        "med_cal": 0.687,
+        "p_gt_weather_cal": 35.8,
+        "p_gt_qqq_cal": 65.8,
+        "p_gt_passive_cal": 57.8
+      }
+    },
+    "504": {
+      "QQQ B&H": {
+        "med_cagr": 18.11,
+        "med_mdd": -31.46,
+        "med_sh": 0.83,
+        "med_cal": 0.615,
+        "p_gt_weather_cal": 20.0,
+        "p_gt_qqq_cal": 0.0,
+        "p_gt_passive_cal": 41.6
+      },
+      "Passive Big-8": {
+        "med_cagr": 21.59,
+        "med_mdd": -35.21,
+        "med_sh": 0.88,
+        "med_cal": 0.617,
+        "p_gt_weather_cal": 16.6,
+        "p_gt_qqq_cal": 58.4,
+        "p_gt_passive_cal": 0.0
+      },
+      "Current Weather": {
+        "med_cagr": 19.42,
+        "med_mdd": -28.37,
+        "med_sh": 0.94,
+        "med_cal": 0.686,
+        "p_gt_weather_cal": 0.0,
+        "p_gt_qqq_cal": 80.0,
+        "p_gt_passive_cal": 83.4
+      },
+      "50/50 Big-8 1.0x": {
+        "med_cagr": 19.85,
+        "med_mdd": -26.78,
+        "med_sh": 0.92,
+        "med_cal": 0.762,
+        "p_gt_weather_cal": 63.8,
+        "p_gt_qqq_cal": 82.0,
+        "p_gt_passive_cal": 76.0
+      },
+      "Q1 Big-8 1.0x": {
+        "med_cagr": 18.37,
+        "med_mdd": -25.24,
+        "med_sh": 0.92,
+        "med_cal": 0.787,
+        "p_gt_weather_cal": 58.8,
+        "p_gt_qqq_cal": 78.0,
+        "p_gt_passive_cal": 73.4
+      },
+      "50/50 Boosted": {
+        "med_cagr": 20.39,
+        "med_mdd": -29.39,
+        "med_sh": 0.86,
+        "med_cal": 0.713,
+        "p_gt_weather_cal": 51.4,
+        "p_gt_qqq_cal": 73.8,
+        "p_gt_passive_cal": 63.6
+      }
+    }
+  },
+  "battery3_nightmare_a_chop": {
+    "QQQ B&H": {
+      "med_cagr": 16.01,
+      "med_mdd": -28.56,
+      "med_sh": 0.77,
+      "med_cal": 0.583,
+      "p_gt_weather_cal": 34.6,
+      "p_gt_qqq_cal": 0.0,
+      "p_gt_passive_cal": 55.8
+    },
+    "Passive Big-8": {
+      "med_cagr": 18.15,
+      "med_mdd": -32.17,
+      "med_sh": 0.81,
+      "med_cal": 0.553,
+      "p_gt_weather_cal": 21.8,
+      "p_gt_qqq_cal": 44.2,
+      "p_gt_passive_cal": 0.0
+    },
+    "Current Weather": {
+      "med_cagr": 17.01,
+      "med_mdd": -26.6,
+      "med_sh": 0.86,
+      "med_cal": 0.626,
+      "p_gt_weather_cal": 0.0,
+      "p_gt_qqq_cal": 65.4,
+      "p_gt_passive_cal": 78.2
+    },
+    "50/50 Big-8 1.0x": {
+      "med_cagr": 16.55,
+      "med_mdd": -26.93,
+      "med_sh": 0.85,
+      "med_cal": 0.636,
+      "p_gt_weather_cal": 41.6,
+      "p_gt_qqq_cal": 59.2,
+      "p_gt_passive_cal": 66.8
+    },
+    "Q1 Big-8 1.0x": {
+      "med_cagr": 15.31,
+      "med_mdd": -24.82,
+      "med_sh": 0.85,
+      "med_cal": 0.628,
+      "p_gt_weather_cal": 41.6,
+      "p_gt_qqq_cal": 57.8,
+      "p_gt_passive_cal": 58.0
+    },
+    "50/50 Boosted": {
+      "med_cagr": 17.27,
+      "med_mdd": -29.13,
+      "med_sh": 0.81,
+      "med_cal": 0.592,
+      "p_gt_weather_cal": 37.6,
+      "p_gt_qqq_cal": 52.2,
+      "p_gt_passive_cal": 57.6
+    }
+  },
+  "battery3_nightmare_b_crash": {
+    "QQQ B&H": {
+      "med_cagr": 11.09,
+      "med_mdd": -53.4,
+      "med_sh": 0.46,
+      "med_cal": 0.201,
+      "p_gt_weather_cal": 8.2,
+      "p_gt_qqq_cal": 0.0,
+      "p_gt_passive_cal": 47.6
+    },
+    "Passive Big-8": {
+      "med_cagr": 12.11,
+      "med_mdd": -59.81,
+      "med_sh": 0.46,
+      "med_cal": 0.197,
+      "p_gt_weather_cal": 4.4,
+      "p_gt_qqq_cal": 52.4,
+      "p_gt_passive_cal": 0.0
+    },
+    "Current Weather": {
+      "med_cagr": 13.0,
+      "med_mdd": -39.82,
+      "med_sh": 0.6,
+      "med_cal": 0.322,
+      "p_gt_weather_cal": 0.0,
+      "p_gt_qqq_cal": 91.8,
+      "p_gt_passive_cal": 95.6
+    },
+    "50/50 Big-8 1.0x": {
+      "med_cagr": 13.2,
+      "med_mdd": -34.17,
+      "med_sh": 0.6,
+      "med_cal": 0.374,
+      "p_gt_weather_cal": 61.8,
+      "p_gt_qqq_cal": 88.2,
+      "p_gt_passive_cal": 89.2
+    },
+    "Q1 Big-8 1.0x": {
+      "med_cagr": 12.42,
+      "med_mdd": -25.63,
+      "med_sh": 0.64,
+      "med_cal": 0.477,
+      "p_gt_weather_cal": 69.8,
+      "p_gt_qqq_cal": 87.2,
+      "p_gt_passive_cal": 88.2
+    },
+    "50/50 Boosted": {
+      "med_cagr": 13.14,
+      "med_mdd": -35.43,
+      "med_sh": 0.57,
+      "med_cal": 0.367,
+      "p_gt_weather_cal": 58.4,
+      "p_gt_qqq_cal": 85.8,
+      "p_gt_passive_cal": 86.0
+    }
+  },
+  "battery3_nightmare_c_jitter": {
+    "QQQ B&H": {
+      "med_cagr": 18.42,
+      "med_mdd": -28.65,
+      "med_sh": 0.85,
+      "med_cal": 0.635,
+      "p_gt_weather_cal": 32.4,
+      "p_gt_qqq_cal": 0.0,
+      "p_gt_passive_cal": 39.0
+    },
+    "Passive Big-8": {
+      "med_cagr": 22.19,
+      "med_mdd": -32.91,
+      "med_sh": 0.9,
+      "med_cal": 0.658,
+      "p_gt_weather_cal": 29.2,
+      "p_gt_qqq_cal": 61.0,
+      "p_gt_passive_cal": 0.0
+    },
+    "Current Weather": {
+      "med_cagr": 19.72,
+      "med_mdd": -27.09,
+      "med_sh": 0.94,
+      "med_cal": 0.706,
+      "p_gt_weather_cal": 0.0,
+      "p_gt_qqq_cal": 67.6,
+      "p_gt_passive_cal": 70.8
+    },
+    "50/50 Big-8 1.0x": {
+      "med_cagr": 19.27,
+      "med_mdd": -27.48,
+      "med_sh": 0.9,
+      "med_cal": 0.707,
+      "p_gt_weather_cal": 43.0,
+      "p_gt_qqq_cal": 61.4,
+      "p_gt_passive_cal": 56.0
+    },
+    "Q1 Big-8 1.0x": {
+      "med_cagr": 17.48,
+      "med_mdd": -25.24,
+      "med_sh": 0.88,
+      "med_cal": 0.705,
+      "p_gt_weather_cal": 38.0,
+      "p_gt_qqq_cal": 58.6,
+      "p_gt_passive_cal": 51.6
+    },
+    "50/50 Boosted": {
+      "med_cagr": 19.31,
+      "med_mdd": -29.72,
+      "med_sh": 0.82,
+      "med_cal": 0.655,
+      "p_gt_weather_cal": 26.8,
+      "p_gt_qqq_cal": 50.0,
+      "p_gt_passive_cal": 40.4
+    }
+  },
+  "injected_crash_beta": 1.08,
+  "injected_crash_resid_vol_pct": 0.424
+}

@@ -1,37 +1,37 @@
 {
   "strategy": "QQQ volatility target 20%, max 1.5x (QLD for exposure above 1x), 10-point deadband, next-open execution",
   "start": "1999-04-12",
-  "end": "2026-11-11",
+  "end": "2026-12-24",
   "full_period": {
     "QQQ buy & hold (total return)": {
-      "cagr_pct": 10.271814275741775,
+      "cagr_pct": 10.177581911116572,
       "max_dd_pct": -82.96390745770393,
-      "sharpe": 0.418921716526424,
+      "sharpe": 0.41507659357757243,
       "avg_exposure": 1.0
     },
     "QQQ 200-day rule (T-bills below)": {
-      "cagr_pct": 7.689726486162862,
+      "cagr_pct": 7.565812075116307,
       "max_dd_pct": -51.22997098720177,
-      "sharpe": 0.39644029115347434,
-      "avg_exposure": 0.7210776545166403
+      "sharpe": 0.38941807518380295,
+      "avg_exposure": 0.7184048199684406
     },
     "Vol target 20%, max 1.0x": {
-      "cagr_pct": 11.521821205607408,
-      "max_dd_pct": -54.88924734379839,
-      "sharpe": 0.5866203974461618,
-      "avg_exposure": 0.8333672474537615
+      "cagr_pct": 11.418165367867728,
+      "max_dd_pct": -54.88924734379833,
+      "sharpe": 0.5806905567500852,
+      "avg_exposure": 0.8317914863254643
     },
     "Vol target 20%, max 1.25x": {
-      "cagr_pct": 12.551600441728228,
-      "max_dd_pct": -54.88924734379839,
-      "sharpe": 0.5966241397929106,
-      "avg_exposure": 0.9707084862239096
+      "cagr_pct": 12.442599364953487,
+      "max_dd_pct": -54.88924734379833,
+      "sharpe": 0.5912047812674559,
+      "avg_exposure": 0.9685416709422048
     },
     "STRATEGY: Vol target 20%, max 1.5x": {
-      "cagr_pct": 12.818442782533634,
-      "max_dd_pct": -54.88924734379839,
-      "sharpe": 0.5876843130970064,
-      "avg_exposure": 1.0520575337564164
+      "cagr_pct": 12.708049002787835,
+      "max_dd_pct": -54.88924734379833,
+      "sharpe": 0.5825710287585729,
+      "avg_exposure": 1.0495406293302612
     }
   },
   "years_beating_qqq": {
@@ -42,75 +42,75 @@
   },
   "n_years": 28,
   "turnover_x_per_year": {
-    "QQQ buy & hold (total return)": 0.0362531017369727,
-    "QQQ 200-day rule (T-bills below)": 6.815583126550868,
-    "Vol target 20%, max 1.0x": 1.160967219487114,
-    "Vol target 20%, max 1.25x": 3.079708313922564,
-    "STRATEGY: Vol target 20%, max 1.5x": 5.72783887973351
+    "QQQ buy & hold (total return)": 0.03609903142913619,
+    "QQQ 200-day rule (T-bills below)": 6.8588159715358765,
+    "Vol target 20%, max 1.0x": 1.172414278913747,
+    "Vol target 20%, max 1.25x": 3.083000975785782,
+    "STRATEGY: Vol target 20%, max 1.5x": 5.719877379279119
   },
   "sensitivity": {
     "QLD leverage, 10 bps (base case)": {
-      "cagr_pct": 12.818442782533634,
-      "max_dd_pct": -54.88924734379839,
-      "sharpe": 0.5876843130970064,
-      "avg_exposure": 1.0520575337564164,
-      "turnover_x_per_year": 5.72783887973351
+      "cagr_pct": 12.708049002787835,
+      "max_dd_pct": -54.88924734379833,
+      "sharpe": 0.5825710287585729,
+      "avg_exposure": 1.0495406293302612,
+      "turnover_x_per_year": 5.719877379279119
     },
     "QLD leverage, 20 bps": {
-      "cagr_pct": 12.176104341051452,
+      "cagr_pct": 12.067222259036914,
       "max_dd_pct": -55.066370937785415,
-      "sharpe": 0.559788464377302,
-      "avg_exposure": 1.0520575337564164,
-      "turnover_x_per_year": 5.727838879733511
+      "sharpe": 0.5547042881379756,
+      "avg_exposure": 1.0495406293302612,
+      "turnover_x_per_year": 5.7198773792791195
     },
     "QLD leverage, 30 bps": {
-      "cagr_pct": 11.537219808225263,
+      "cagr_pct": 11.429836537422444,
       "max_dd_pct": -55.24282391283424,
-      "sharpe": 0.5318702738953958,
-      "avg_exposure": 1.0520575337564164,
-      "turnover_x_per_year": 5.727838879733509
+      "sharpe": 0.5268154833082848,
+      "avg_exposure": 1.0495406293302612,
+      "turnover_x_per_year": 5.7198773792791195
     },
     "Margin at T-bill + 0.3% (futures-like)": {
-      "cagr_pct": 13.311948816993313,
-      "max_dd_pct": -54.88924734379839,
-      "sharpe": 0.609337204119716,
-      "avg_exposure": 1.0478542436876763,
-      "turnover_x_per_year": 3.7505568739889843
+      "cagr_pct": 13.19897230569984,
+      "max_dd_pct": -54.88924734379833,
+      "sharpe": 0.6041346417101843,
+      "avg_exposure": 1.0453554283021265,
+      "turnover_x_per_year": 3.750998528925646
     },
     "Margin at T-bill + 1%": {
-      "cagr_pct": 13.176503073041257,
-      "max_dd_pct": -54.88924734379839,
-      "sharpe": 0.6034407229054662,
-      "avg_exposure": 1.0480351838721123,
-      "turnover_x_per_year": 3.746813159963023
+      "cagr_pct": 13.06423631457767,
+      "max_dd_pct": -54.88924734379833,
+      "sharpe": 0.5982619451197042,
+      "avg_exposure": 1.0455355898026526,
+      "turnover_x_per_year": 3.747270725129283
     },
     "Margin at T-bill + 2%": {
-      "cagr_pct": 12.982465431093736,
-      "max_dd_pct": -54.88924734379839,
-      "sharpe": 0.5950572712316339,
-      "avg_exposure": 1.0480581788782535,
-      "turnover_x_per_year": 3.740802096143056
+      "cagr_pct": 12.871214260148411,
+      "max_dd_pct": -54.88924734379833,
+      "sharpe": 0.5899113726122811,
+      "avg_exposure": 1.0455584858487905,
+      "turnover_x_per_year": 3.7412852074394123
     },
     "No deadband (trade every day)": {
-      "cagr_pct": 12.617286446265584,
-      "max_dd_pct": -52.44156363780179,
-      "sharpe": 0.5797814837644006,
-      "avg_exposure": 1.0534510735449394,
-      "turnover_x_per_year": 9.73261158916674
+      "cagr_pct": 12.53107232971502,
+      "max_dd_pct": -52.441563637801856,
+      "sharpe": 0.5756245306033001,
+      "avg_exposure": 1.0510192548077872,
+      "turnover_x_per_year": 9.712982736242129
     }
   },
   "qld_model_check": {
-    "real_qld_cagr_pct": 24.26403552951062,
-    "synthetic_cagr_pct": 24.322411318097558,
-    "daily_tracking_error_bps": 24.791286210714375,
+    "real_qld_cagr_pct": 23.81348160009693,
+    "synthetic_cagr_pct": 23.87674906252366,
+    "daily_tracking_error_bps": 24.7544142691548,
     "from": "2006-06-22"
   },
   "parameter_grid": {
     "combinations": 48,
-    "cagr_min": 9.923026079094853,
-    "cagr_median": 12.685930720477923,
-    "cagr_max": 16.716231664057535,
-    "beat_qqq_cagr": 45,
-    "beat_qqq_cagr_and_drawdown": 45
+    "cagr_min": 9.877329810286394,
+    "cagr_median": 12.560436515044715,
+    "cagr_max": 16.573639446874864,
+    "beat_qqq_cagr": 46,
+    "beat_qqq_cagr_and_drawdown": 46
   }
 }

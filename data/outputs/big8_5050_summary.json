@@ -1,0 +1,82 @@
+{
+  "strategy": "Big Eight 50/50 Blend (no leverage: 50% Weather 20%/Vol21 + 50% F2_med EMA 50/200 +/-2.5%)",
+  "start": "2011-02-01",
+  "end": "2026-12-24",
+  "parameters": {
+    "top_n": 8,
+    "weather_weight": 0.5,
+    "trend_weight": 0.5,
+    "target_vol": 0.2,
+    "vol_lookback_days": 21,
+    "ema_fast_span": 50,
+    "ema_slow_span": 200,
+    "hysteresis_band": 0.025,
+    "rebalance_deadband": 0.08,
+    "rebalance_on_primary_flip": true,
+    "max_exposure": 1.0,
+    "cost_bps": 10.0
+  },
+  "metrics": {
+    "Big Eight 50/50 (1.0x)": {
+      "end_100k": 1830626.55,
+      "cagr_pct": 20.07,
+      "vol_pct": 20.19,
+      "sharpe": 0.93,
+      "sortino": 1.33,
+      "max_dd_pct": -28.16,
+      "calmar": 0.71,
+      "ulcer_idx": 8.6,
+      "max_uw_days": 367,
+      "avg_exposure": 0.9103,
+      "n_trades": 57,
+      "trades_per_yr": 3.52,
+      "turnover_x_per_yr": 0.46
+    },
+    "Big Eight Weather Plan (1.0x)": {
+      "end_100k": 1660684.78,
+      "cagr_pct": 19.34,
+      "vol_pct": 19.25,
+      "sharpe": 0.93,
+      "sortino": 1.33,
+      "max_dd_pct": -34.22,
+      "calmar": 0.57,
+      "ulcer_idx": 8.4,
+      "max_uw_days": 353,
+      "avg_exposure": 0.9009,
+      "n_trades": 120,
+      "trades_per_yr": 7.49,
+      "turnover_x_per_yr": 1.04
+    },
+    "QQQ buy & hold": {
+      "end_100k": 1371507.3,
+      "cagr_pct": 17.91,
+      "vol_pct": 21.02,
+      "sharpe": 0.81,
+      "sortino": 1.15,
+      "max_dd_pct": -35.12,
+      "calmar": 0.51,
+      "ulcer_idx": 8.78,
+      "max_uw_days": 493,
+      "avg_exposure": 1.0,
+      "n_trades": 1,
+      "trades_per_yr": 0.0,
+      "turnover_x_per_yr": 0.0
+    }
+  },
+  "calendar_years_beating_qqq": 9,
+  "calendar_years_beating_weather": 13,
+  "n_calendar_years": 16,
+  "latest_signal": {
+    "as_of": "2026-12-24",
+    "qqq_close": 683.97,
+    "ema_fast": 674.16,
+    "ema_slow": 676.66,
+    "qqq_vol_pct": 28.77,
+    "primary_state": 1,
+    "secondary_state": -1,
+    "regime_4bucket": "BULL_PULLBACK",
+    "weather_target": 0.6952,
+    "trend_target": 1.0,
+    "target_weight": 0.8476
+  }
+}

@@ -82,6 +82,51 @@ def refresh_prices(symbols: Iterable[str], start: str = "2010-06-01") -> List[st
 ALIAS = {"FB": "META", "GOOG": "GOOGL", "PCLN": "BKNG"}
 
 
+def sanitize_pit_shares(sh: pd.DataFrame) -> pd.DataFrame:
+    """Strictly causal sanitizer for SEC XBRL share-count unit and split glitches (in billions).
+
+    Processes each symbol chronologically using only prior valid observations (no look-ahead):
+      - Physically impossible initial count (>10,000B -> /1e6; >500B -> /1e3).
+      - Relative 1e6x or 1e3x unit spikes vs. prior valid count -> divide by 1e6 or 1e3.
+      - Isolated >4x jump (e.g. split double-count like NFLX 2015-09-30) -> hold prior valid count.
+      - Near-zero placeholder (<1e-4B when prior >1e-2B) or >100x drop -> hold prior valid count.
+    """
+    out = sh.copy().sort_values(["symbol", "quarter_date"]).reset_index(drop=True)
+    fixed_vals = out["shares_bn"].astype(float).values.copy()
+    for _, idx in out.groupby("symbol", sort=False).groups.items():
+        positions = np.asarray(idx, dtype=int)
+        prev_valid: Optional[float] = None
+        for p in positions:
+            val = float(fixed_vals[p])
+            if not np.isfinite(val):
+                continue
+            if prev_valid is None:
+                if val > 1e4:
+                    val /= 1e6
+                elif val > 5e2:
+                    val /= 1e3
+                if val >= 1e-3:
+                    prev_valid = val
+                fixed_vals[p] = val
+                continue
+            ratio = val / prev_valid if prev_valid > 0 else 1.0
+            if 5e5 <= ratio <= 2e6:
+                val /= 1e6
+            elif 5e2 <= ratio <= 2e3:
+                val /= 1e3
+            elif ratio > 4.0:
+                val = prev_valid
+            elif val < 1e-4 and prev_valid > 1e-2:
+                val = prev_valid
+            elif ratio < 1e-2:
+                val = prev_valid
+            fixed_vals[p] = val
+            if val > 0:
+                prev_valid = val
+    out["shares_bn"] = fixed_vals
+    return out
+
+
 def members_at(quarter_date: str) -> List[str]:
     """True Nasdaq-100 members on a date: current members, undoing every index change dated after it."""
     cur = json.loads((BIG8 / "current_members.json").read_text(encoding="utf-8"))
