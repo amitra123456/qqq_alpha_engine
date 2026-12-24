@@ -10,7 +10,8 @@ A second plan, the **Big Eight Weather Plan**, applies the same weather rule (no
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | [`strategies/voltarget_qqq/`](strategies/voltarget_qqq/) | Volatility-Target QQQ (v6.0.0) | 1.5x (QLD) | 1999-04 to 2026-12 | 12.71% | -54.89% | 0.58 | 0.23 | [Manual](strategies/voltarget_qqq/STRATEGY_MANUAL.md) |
 | [`strategies/big8_weather/`](strategies/big8_weather/) | Big Eight Weather Plan | 1.0x (none) | 2011-02 to 2026-12 | 19.34% | -34.22% | 0.93 | 0.57 | [Manual](strategies/big8_weather/STRATEGY_MANUAL.md) |
-| [`strategies/big8_5050/`](strategies/big8_5050/) | **Big Eight 50/50 Blend (NEW)** | **1.0x (none)** | 2011-02 to 2026-12 | **20.07%** | **-28.16%** | **0.93** | **0.71** | [Manual](strategies/big8_5050/STRATEGY_MANUAL.md) |
+| [`strategies/big8_5050/`](strategies/big8_5050/) | Big Eight 50/50 Blend | 1.0x (none) | 2011-02 to 2026-12 | 20.07% | -28.16% | 0.93 | 0.71 | [Manual](strategies/big8_5050/STRATEGY_MANUAL.md) |
+| [`strategies/big8_l1/`](strategies/big8_l1/) | **Big Eight L1 Shield (NEW)** | **1.0x (none)** | 2011-02 to 2026-12 | **20.42%** | **-27.51%** | **0.94** | **0.74** | [Manual](strategies/big8_l1/STRATEGY_MANUAL.md) |
 
 ---
 

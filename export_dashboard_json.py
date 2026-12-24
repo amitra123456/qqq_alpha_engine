@@ -94,27 +94,34 @@ def _sample_endpoints(df: pd.DataFrame, rule: str) -> pd.DataFrame:
 
 def build_state() -> Dict[str, Any]:
     s50 = _load_json(OUT / "big8_5050_summary.json")
+    sl1 = _load_json(OUT / "big8_l1_summary.json")
     svt = _load_json(OUT / "voltarget_summary.json")
     mc50 = _load_json(OUT / "big8_5050_montecarlo_summary.json")
+    mcl1 = _load_json(OUT / "ema20_recovery_stress_summary.json")
     dca = _load_json(OUT / "dca_schedule_summary.json")
 
     sig_5050 = _load_json(OUT / "production_big8_5050_signal.json")
+    sig_l1 = _load_json(OUT / "production_big8_l1_signal.json")
     sig_weather = _load_json(OUT / "production_big8_signal.json")
     sig_vt = _load_json(OUT / "production_voltarget_signal.json")
 
     p50_df = pd.read_csv(OUT / "big8_5050_period_stats.csv")
+    pl1_df = pd.read_csv(OUT / "big8_l1_period_stats.csv")
     pvt_df = pd.read_csv(OUT / "voltarget_period_stats.csv")
 
     cal50_df = pd.read_csv(OUT / "big8_5050_calendar_years.csv", index_col=0)
+    call1_df = pd.read_csv(OUT / "big8_l1_calendar_years.csv", index_col=0)
     calvt_df = pd.read_csv(OUT / "voltarget_calendar_years.csv", index_col=0)
 
     log50_df = pd.read_csv(OUT / "big8_5050_trade_log.csv")
+    logl1_df = pd.read_csv(OUT / "big8_l1_trade_log.csv")
     logw_df = pd.read_csv(OUT / "big8_trade_log.csv")
 
     lineups_df = pd.read_csv(OUT / "big8_lineups.csv")
 
     # Daily NAV series
     nav50_df = pd.read_csv(OUT / "big8_5050_daily_nav.csv", index_col=0, parse_dates=True).sort_index()
+    navl1_df = pd.read_csv(OUT / "big8_l1_daily_nav.csv", index_col=0, parse_dates=True).sort_index()
     navvt_df = pd.read_csv(OUT / "voltarget_daily_nav.csv", index_col=0, parse_dates=True).sort_index()
 
     # Common 2011 -> latest weekly curve (always include start & end dates)
@@ -125,35 +132,53 @@ def build_state() -> Dict[str, Any]:
     joined = pd.DataFrame(
         {
             "big8_5050": nav50_df["big8_5050"],
+            "big8_l1": navl1_df["big8_l1"].reindex(nav50_df.index).ffill(),
             "big8_weather": nav50_df["big8_weather_plan"],
             "qqq": nav50_df["qqq_buy_and_hold"],
             "exposure_5050": nav50_df["invested_fraction"],
+            "exposure_l1": navl1_df["invested_fraction"].reindex(nav50_df.index).ffill(),
             "regime_5050": nav50_df["regime_4bucket"],
+            "state_l1": navl1_df["state_label"].reindex(nav50_df.index).ffill(),
             "qqq_vol_pct": nav50_df["qqq_vol_pct"],
         }
     ).join(navvt_df[[vt15_col]].rename(columns={vt15_col: "voltarget_qqq"}), how="left")
     joined["voltarget_qqq"] = joined["voltarget_qqq"].ffill().bfill()
 
     # Normalize to 1.0 at start
-    for col in ("big8_5050", "big8_weather", "voltarget_qqq", "qqq"):
+    for col in ("big8_5050", "big8_l1", "big8_weather", "voltarget_qqq", "qqq"):
         joined[col] = joined[col] / float(joined[col].iloc[0])
     joined["big8_5050_dd"] = _drawdown_pct(joined["big8_5050"])
+    joined["big8_l1_dd"] = _drawdown_pct(joined["big8_l1"])
     joined["big8_weather_dd"] = _drawdown_pct(joined["big8_weather"])
     joined["qqq_dd"] = _drawdown_pct(joined["qqq"])
+
+    # Exact rolling 10Y beat-QQQ % for L1 from daily curve
+    l1_arr = joined["big8_l1"].to_numpy()
+    qq_arr = joined["qqq"].to_numpy()
+    win10 = 2520
+    l1_roll10_beat = (
+        round(float(np.mean((l1_arr[win10:] / l1_arr[:-win10]) > (qq_arr[win10:] / qq_arr[:-win10])) * 100.0), 1)
+        if len(l1_arr) > win10
+        else 100.0
+    )
 
     wk = _sample_endpoints(joined, "W-FRI")
     common_2011_weekly = [
         {
             "date": d.strftime("%Y-%m-%d"),
             "big8_5050": round(float(r.big8_5050), 4),
+            "big8_l1": round(float(r.big8_l1), 4),
             "big8_weather": round(float(r.big8_weather), 4),
             "voltarget_qqq": round(float(r.voltarget_qqq), 4),
             "qqq": round(float(r.qqq), 4),
             "big8_5050_dd": round(float(r.big8_5050_dd), 2),
+            "big8_l1_dd": round(float(r.big8_l1_dd), 2),
             "big8_weather_dd": round(float(r.big8_weather_dd), 2),
             "qqq_dd": round(float(r.qqq_dd), 2),
             "exposure_5050": round(float(r.exposure_5050), 3),
+            "exposure_l1": round(float(r.exposure_l1), 3),
             "regime_5050": str(r.regime_5050),
+            "state_l1": str(r.state_l1),
             "qqq_vol_pct": round(float(r.qqq_vol_pct), 1),
         }
         for d, r in wk.iterrows()
@@ -192,6 +217,16 @@ def build_state() -> Dict[str, Any]:
             "diff_vs_qqq": round(float(r["Big Eight 50/50 (1.0x)"] - r["QQQ buy & hold"]), 2),
         }
         for y, r in cal50_df.iterrows()
+    ]
+    cal_l1 = [
+        {
+            "year": int(y),
+            "strategy": round(float(r["Big Eight L1 Shield (1.0x)"]), 2),
+            "b5050": round(float(r["Big Eight 50/50 (1.0x)"]), 2),
+            "qqq": round(float(r["QQQ buy & hold"]), 2),
+            "diff_vs_qqq": round(float(r["Big Eight L1 Shield (1.0x)"] - r["QQQ buy & hold"]), 2),
+        }
+        for y, r in call1_df.iterrows()
     ]
     cal_weather = [
         {
@@ -322,6 +357,36 @@ def build_state() -> Dict[str, Any]:
                 "live": sig_5050,
                 "recent_trades": log50_df.tail(25).to_dict(orient="records"),
                 "monte_carlo": mc_compact,
+            },
+            {
+                "id": "big8_l1",
+                "folder": "strategies/big8_l1",
+                "manual_path": "strategies/big8_l1/STRATEGY_MANUAL.md",
+                "name": "Big Eight L1 Shield",
+                "short_name": "Big-8 L1",
+                "badge": "CRASH SHIELD · 1.0x",
+                "tagline": "0% stocks in confirmed bears (EMA50<EMA200×0.975) + fast EMA(20/200) recovery.",
+                "max_exposure": 1.0,
+                "window": f"{sl1['start']} to {sl1['end']}",
+                "parameters": sl1["parameters"],
+                "metrics": sl1["metrics"]["Big Eight L1 Shield (1.0x)"],
+                "calendar_years_beating_qqq": sl1["calendar_years_beating_qqq"],
+                "calendar_years_beating_5050": sl1["calendar_years_beating_5050"],
+                "n_calendar_years": sl1["n_calendar_years"],
+                "periods": _period_rows(pl1_df, "Big Eight L1 Shield (1.0x)"),
+                "calendar_years": cal_l1,
+                "live": sig_l1,
+                "recent_trades": logl1_df.tail(25).to_dict(orient="records"),
+                "l1_mc": {
+                    **mcl1["b2_mc_5y_10k"]["L1 + EMA20/200 Rec"],
+                    "crash_med_mdd": mcl1["b3_dotcom_gfc_crash"]["L1 + EMA20/200 Rec"]["med_mdd"],
+                    "qqq_crash_med_mdd": mcl1["b3_dotcom_gfc_crash"]["QQQ B&H"]["med_mdd"],
+                    "crash_beat_5050_pct": mcl1["b3_dotcom_gfc_crash"]["L1 + EMA20/200 Rec"]["p_gt_5050_cal"],
+                    "rolling_10y_beat_qqq_pct": l1_roll10_beat,
+                    "q27y": mcl1["q27y_baselines"]["L1 + EMA20/200 Rec"],
+                    "grid_beat_5050": mcl1["b1_grid_summary"]["b8_l1_beat_5050_cagr_and_cal"],
+                    "grid_total": mcl1["b1_grid_summary"]["n_combos"],
+                },
             },
             {
                 "id": "big8_weather",

@@ -86,6 +86,46 @@ big_eight_5050:
   backtest_start: "2011-02-01"
 
 # ---------------------------------------------------------------------------
+# Fourth live plan: Big Eight L1 Shield (Bear = 0% + EMA 20/200 3-state recovery, no leverage)
+# Same quarterly point-in-time Top-8 Nasdaq-100 cap-weighted basket.
+# 3-State Decoupled Machine on QQQ:
+#   - BULL (1)     -> BEAR (-1)    when EMA(50) < EMA(200) * 0.975
+#   - BEAR (-1)    -> RECOVERY (2) when EMA(20) > EMA(200)  (or BULL if EMA(50) > EMA(200) * 1.025)
+#   - RECOVERY (2) -> BULL (1)     when EMA(50) > EMA(200)  |  -> BEAR (-1) if EMA(20) < EMA(200) * 0.985
+# Allocation: BULL/RECOVERY = 50% * min(1.0, 20% / Vol21) + 50%; BEAR = 0% (100% SGOV T-bills).
+# ---------------------------------------------------------------------------
+big_eight_l1:
+  top_n: 8
+  weighting_scheme: "market_cap_proportional"
+  reconstitution_cadence: "quarterly"
+  reconstitution_execution: "first_open_after_quarter_end"
+  excluded_dual_class_tickers: ["GOOG"]
+  signal_symbol: "QQQ"
+  weather_weight: 0.50
+  trend_weight: 0.50
+  bear_exposure: 0.0
+  target_vol: 0.20
+  max_exposure: 1.0
+  vol_lookback_days: 21
+  ema_fast_span: 50
+  ema_slow_span: 200
+  ema_rec_fast_span: 20
+  ema_rec_slow_span: 200
+  bear_entry_band: 0.025
+  bull_confirm_band: 0.025
+  rec_entry_band: 0.0
+  rec_fail_band: 0.015
+  rebalance_deadband: 0.08
+  rebalance_on_state_flip: true
+  tbill_etf: "SGOV"
+  tbill_etf_fallback: "BIL"
+  signal_evaluation: "completed_daily_close"
+  intraday_close_cutoff_et: "16:05"
+  execution_timing: "next_open"
+  backtest_cost_bps: 10.0
+  backtest_start: "2011-02-01"
+
+# ---------------------------------------------------------------------------
 # Previous strategy v5.0.0 (reference only)
 # ---------------------------------------------------------------------------
 portfolio_rules:
