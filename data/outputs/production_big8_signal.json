@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T13:39:15.544649",
+  "timestamp": "2026-12-24T15:45:30.119206",
   "strategy": "Big Eight Weather Plan (no leverage)",
   "data_source_mode": "LIVE_ALPACA_SIP",
   "bar_as_of_date": "2026-12-24",
@@ -14,9 +14,9 @@
   },
   "qqq_realised_vol_pct": 28.77,
   "target_invested": 0.6952,
-  "current_invested": null,
-  "current_invested_source": "unknown (first run)",
-  "action": "REBALANCE_AT_NEXT_OPEN",
+  "current_invested": 0.6952,
+  "current_invested_source": "previous saved signal",
+  "action": "HOLD_NO_TRADE",
   "invested_after_orders": 0.6952,
   "portfolio_equity": 100000.0,
   "holdings": [
@@ -25,8 +25,8 @@
       "role": "STOCK",
       "basket_weight_pct": 20.98,
       "target_weight_pct": 14.59,
-      "target_dollars": 14587.12,
-      "target_shares": 42.1996,
+      "target_dollars": 14586.11,
+      "target_shares": 42.1966,
       "spot_price": 345.67
     },
     {
@@ -34,8 +34,8 @@
       "role": "STOCK",
       "basket_weight_pct": 14.57,
       "target_weight_pct": 10.13,
-      "target_dollars": 10133.11,
-      "target_shares": 34.5946,
+      "target_dollars": 10132.4,
+      "target_shares": 34.5922,
       "spot_price": 292.91
     },
     {
@@ -43,8 +43,8 @@
       "role": "STOCK",
       "basket_weight_pct": 14.11,
       "target_weight_pct": 9.81,
-      "target_dollars": 9806.76,
-      "target_shares": 21.0161,
+      "target_dollars": 9806.08,
+      "target_shares": 21.0147,
       "spot_price": 466.63
     },
     {
@@ -52,17 +52,17 @@
       "role": "STOCK",
       "basket_weight_pct": 14.0,
       "target_weight_pct": 9.73,
-      "target_dollars": 9734.41,
-      "target_shares": 68.6344,
+      "target_dollars": 9733.74,
+      "target_shares": 68.6296,
       "spot_price": 141.83
     },
     {
       "symbol": "AMZN",
       "role": "STOCK",
       "basket_weight_pct": 12.06,
-      "target_weight_pct": 8.39,
-      "target_dollars": 8385.54,
-      "target_shares": 30.5807,
+      "target_weight_pct": 8.38,
+      "target_dollars": 8384.95,
+      "target_shares": 30.5786,
       "spot_price": 274.21
     },
     {
@@ -70,8 +70,8 @@
       "role": "STOCK",
       "basket_weight_pct": 8.69,
       "target_weight_pct": 6.04,
-      "target_dollars": 6044.91,
-      "target_shares": 38.9617,
+      "target_dollars": 6044.49,
+      "target_shares": 38.959,
       "spot_price": 155.15
     },
     {
@@ -79,8 +79,8 @@
       "role": "STOCK",
       "basket_weight_pct": 7.82,
       "target_weight_pct": 5.44,
-      "target_dollars": 5439.81,
-      "target_shares": 13.6548,
+      "target_dollars": 5439.43,
+      "target_shares": 13.6539,
       "spot_price": 398.38
     },
     {
@@ -88,8 +88,8 @@
       "role": "STOCK",
       "basket_weight_pct": 7.76,
       "target_weight_pct": 5.39,
-      "target_dollars": 5393.18,
-      "target_shares": 7.3188,
+      "target_dollars": 5392.81,
+      "target_shares": 7.3183,
       "spot_price": 736.89
     },
     {
@@ -97,8 +97,8 @@
       "role": "TBILL",
       "basket_weight_pct": null,
       "target_weight_pct": 30.48,
-      "target_dollars": 30475.17,
-      "target_shares": 303.6283,
+      "target_dollars": 30480.0,
+      "target_shares": 303.6764,
       "spot_price": 100.37
     }
   ],
